@@ -30466,7 +30466,8 @@ typedef struct
                                          ((INSTANCE) == UART5)  || \
                                          ((INSTANCE) == USART6) || \
                                          ((INSTANCE) == UART7)  || \
-                                         ((INSTANCE) == UART8))
+                                         ((INSTANCE) == UART8)  || \
+                                         ((INSTANCE) == LPUART1))
 
 /****************** UART Instances : Auto Baud Rate detection *****************/
 #define IS_USART_AUTOBAUDRATE_DETECTION_INSTANCE(INSTANCE) (((INSTANCE) == USART1) || \
